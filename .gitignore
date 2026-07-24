@@ -1,0 +1,35 @@
+# 系统文件
+Thumbs.db
+.DS_Store
+*.log
+
+# 大文件/文档
+*.doc
+*.docx
+*.xlsx
+*.mp4
+*.jpg
+*.png
+*.gif
+*.zip
+*.rar
+
+# 密钥
+AccessKey.xlsx
+密钥.doc
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# IDE
+.idea/
+*.swp
+*.swo
