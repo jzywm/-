@@ -14,8 +14,8 @@ async function generateSignature() {
   const roleArn = process.env.OSS_STS_ROLE_ARN;
   const accessKeyIdLong = process.env.OSS_ACCESS_KEY_ID;
   const accessKeySecretLong = process.env.OSS_ACCESS_KEY_SECRET;
-  console.log('当前读取的 AccessKey ID:', process.env.OSS_ACCESS_KEY_ID);
-  console.log('当前读取的 AccessKey Secret:', process.env.OSS_ACCESS_KEY_SECRET);
+  // 注意：不要在生产环境日志中打印凭证信息
+  // console.log 已移除，避免 OSS 凭证泄露
   if (!bucket || !region || !roleArn || !accessKeyIdLong || !accessKeySecretLong) {
     throw new Error(
       "缺少必要环境变量: OSS_ACCESS_KEY_ID / OSS_ACCESS_KEY_SECRET / OSS_STS_ROLE_ARN / OSS_BUCKET_NAME / OSS_REGION"
